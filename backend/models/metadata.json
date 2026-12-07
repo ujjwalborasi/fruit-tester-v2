@@ -1,0 +1,26 @@
+{
+    "model_name": "FruitTester CNN",
+    "model_version": "1.0.0",
+    "input_shape": [
+        100,
+        100,
+        3
+    ],
+    "color_mode": "RGB",
+    "input_range": [
+        0,
+        255
+    ],
+    "resize_interpolation": "bilinear",
+    "normalization": "embedded_in_model",
+    "classes": [
+        "freshapples",
+        "freshbanana",
+        "freshoranges",
+        "rottenapples",
+        "rottenbanana",
+        "rottenoranges"
+    ],
+    "tensorflow_version": "2.21.0",
+    "test_accuracy": 0.8443291187286377
+}
